@@ -54,7 +54,7 @@ jobs:
 
 **3.** Run the workflow once from **Actions → Update Tulkun → Run workflow** (or push to `main`). Your `output` branch and profile `README.md` whale will appear automatically!
 
-> **Try it in your browser or compare with a friend:** Open the **[Interactive Whale Generator & Comparator](https://pramudithan.github.io/git-tulkun/)** to preview your username instantly, or click **"Use this template"** at the top of this repo.
+> **Try it in your browser or compare with a friend:** Open the **[Interactive Whale Generator & Comparator](https://git-tulkun.pramuditha.is-a.dev/)** to preview your username instantly, or click **"Use this template"** at the top of this repo.
 
 <p align="center">
   <a href="https://github.com/PramudithaN/git-tulkun/releases/latest"><img src="https://img.shields.io/github/v/release/PramudithaN/git-tulkun?style=for-the-badge" alt="Latest Release" /></a>
@@ -77,7 +77,7 @@ Every workflow run automatically generates a `1280×640` lossless WebP social ca
   </a>
 </p>
 
-- **Compare Whales Side-by-Side**: Enter two GitHub usernames in the [Interactive Whale Comparator](https://pramudithan.github.io/git-tulkun/) to compare stages, spine length, and language colors.
+- **Compare Whales Side-by-Side**: Enter two GitHub usernames in the [Interactive Whale Comparator](https://git-tulkun.pramuditha.is-a.dev/) to compare stages, spine length, and language colors.
 - **Join the Community Pod**: Anyone using `git-tulkun` in their public workflow is automatically featured in [`SHOWCASE.md`](SHOWCASE.md)!
 
 ---
